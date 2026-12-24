@@ -468,6 +468,7 @@ Antigravity has native MCP support through its **Agent Manager** panel.
 |--------|-------------|-----------------|--------|
 | **Hugging Face** | Inference API, model hub, datasets | `npx -y mcp-huggingface` | [GitHub](https://github.com/community/mcp-hf) |
 | **ElevenLabs** | Text-to-speech voice synthesis | `pip install elevenlabs-mcp && elevenlabs-mcp --apikey <key>` | [GitHub](https://github.com/eleven-labs/elevenlabs-mcp) |
+| **MartLLM** | Image, video, music and speech generation across many providers behind one API, with a price quote per call | `npx -y martllm mcp` | [GitHub](https://github.com/AL-Global-Org/martllm) |
 | **Chroma** | Vector database for embedding search | `npx -y mcp-chroma` | [GitHub](https://github.com/community/mcp-chroma) |
 | **Pinecone** | Managed vector database queries | `npx -y mcp-pinecone` | [GitHub](https://github.com/community/mcp-pinecone) |
 | **Weaviate** | Semantic vector search | `npx -y mcp-weaviate` | [GitHub](https://github.com/community/mcp-weaviate) |
