@@ -445,6 +445,7 @@ Antigravity has native MCP support through its **Agent Manager** panel.
 | **Figma** | Fetch design files, assets, and annotations | `npm i -g mcp-figma && mcp-figma --token <key>` | [Cursor Marketplace](https://cursor.com/marketplace) |
 | **Google Drive** | List, read, and search Drive files/folders | `npx -y mcp-google-drive` | [GitHub](https://github.com/community/mcp-gdrive) |
 | **Evernote** | Create and search notes in Evernote | `npx -y mcp-evernote` | [GitHub](https://github.com/community/mcp-evernote) |
+| **Eventtia MCP** | Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia (51 tools, OAuth 2.1) | `https://connect-mcp.eventtia.com/mcp` (Streamable HTTP) | [GitHub](https://github.com/Eventtia/connect-mcp-server) |
 
 ---
 
@@ -720,3 +721,4 @@ This directory is released under the **MIT License** — use it freely, contribu
 ## 👤 Author
 
 **Built by Girish Lade** — [https://ladestack.in](https://ladestack.in)
+
