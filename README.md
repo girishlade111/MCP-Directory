@@ -418,6 +418,7 @@ Antigravity has native MCP support through its **Agent Manager** panel.
 | Server | Description | Install Command | Source |
 |--------|-------------|-----------------|--------|
 | **Fetch** | Fetch any URL; converts HTML to Markdown | `npx -y @modelcontextprotocol/server-fetch` | [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) |
+| **Altworthy** | Find alternatives to Big Tech apps and compare ownership, pricing and licenses with dated sources. | `npx -y mcp-remote@0.20.0 https://altworthy.com/mcp` | [GitHub](https://github.com/robertkeus/altworthy-mcp) |
 | **Brave Search** | Real-time web search via Brave Search API | `npx -y @modelcontextprotocol/server-brave-search` | [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) |
 | **Google Maps** | Location search, directions, places | `npx -y @modelcontextprotocol/server-google-maps` | [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps) |
 | **Wikipedia** | Search and read Wikipedia articles | `npx -y mcp-wikipedia` | [GitHub](https://github.com/community/mcp-wikipedia) |
