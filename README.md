@@ -422,6 +422,7 @@ Antigravity has native MCP support through its **Agent Manager** panel.
 | **Google Maps** | Location search, directions, places | `npx -y @modelcontextprotocol/server-google-maps` | [GitHub](https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps) |
 | **Wikipedia** | Search and read Wikipedia articles | `npx -y mcp-wikipedia` | [GitHub](https://github.com/community/mcp-wikipedia) |
 | **Exa Search** | AI-powered semantic web search | `npx -y mcp-exa-search` | [GitHub](https://github.com/exa-labs/mcp) |
+| The **[Jobs API](https://thejobsapi.com)** | Search jobs by title and city with a free US sample | `npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp` | [GitHub](https://github.com/thejobsapi/mcp-server) |
 | **HackerNews** | Top stories, Ask HN, comments | `npx -y mcp-hackernews` | [GitHub](https://github.com/community/mcp-hn) |
 | **YouTube** | Video metadata, transcripts, subtitles | `npx -y mcp-youtube-transcript` | [GitHub](https://github.com/community/mcp-youtube) |
 
